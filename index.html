@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SengketaKu – Panduan Penyelesaian Sengketa Hukum</title>
+  <meta name="description" content="Panduan interaktif penyelesaian sengketa perdata: somasi, negosiasi, mediasi, hingga gugatan, dilengkapi asisten chatbot AI." />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy:  { DEFAULT: '#1a2e5a', 50: '#eef2fb', 100: '#d5dfef', 200: '#aabfdf', 300: '#7a9bcf', 400: '#4a77bf', 500: '#2a56a5', 600: '#1a2e5a', 700: '#152447', 800: '#101a34', 900: '#0a1121' },
+            gold:  { DEFAULT: '#c9a84c', 50: '#fdf8ec', 100: '#f9edc5', 200: '#f2d980', 300: '#e8c24e', 400: '#c9a84c', 500: '#a88838', 600: '#8a6a28', 700: '#6b4f1c', 800: '#4e3712', 900: '#311f08' },
+            teal:  { DEFAULT: '#1a9e8c', 50: '#ebfaf8', 100: '#c5f0ea', 200: '#86e0d4', 300: '#44ccbc', 400: '#1ab5a0', 500: '#1a9e8c', 600: '#167d6e', 700: '#0f5c51', 800: '#093c35', 900: '#041c19' },
+          }
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased">
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 bg-navy text-white shadow-lg transition-all duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Logo -->
+        <a href="#beranda" class="flex items-center gap-2 group">
+          <div class="w-8 h-8 bg-gold rounded-lg flex items-center justify-center">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1a2e5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 1l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/>
+            </svg>
+          </div>
+          <span class="font-bold text-xl tracking-tight">Sengketa<span class="text-gold">Ku</span></span>
+        </a>
+        <!-- Desktop Nav -->
+        <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+          <a href="#jenis-sengketa" class="hover:text-gold transition-colors">Jenis Sengketa</a>
+          <a href="#diagnosis" class="hover:text-gold transition-colors">Diagnosis</a>
+          <a href="#tahapan" class="hover:text-gold transition-colors">Tahapan</a>
+          <a href="#somasi" class="hover:text-gold transition-colors">Draf Somasi</a>
+          <a href="#checklist" class="hover:text-gold transition-colors">Daftar Bukti</a>
+          <a href="#faq" class="hover:text-gold transition-colors">FAQ</a>
+          <a href="#diagnosis" class="ml-2 px-4 py-2 bg-gold text-navy font-semibold rounded-lg hover:bg-yellow-400 transition-colors">Mulai Sekarang</a>
+        </div>
+        <!-- Mobile Hamburger -->
+        <button id="menuBtn" class="md:hidden p-2 rounded-lg hover:bg-navy-700 transition-colors" aria-label="Buka menu">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobileMenu" class="hidden md:hidden bg-navy-800 border-t border-blue-900 px-4 py-3 space-y-2 text-sm font-medium">
+      <a href="#jenis-sengketa" class="block py-2 hover:text-gold transition-colors" onclick="closeMobileMenu()">Jenis Sengketa</a>
+      <a href="#diagnosis" class="block py-2 hover:text-gold transition-colors" onclick="closeMobileMenu()">Diagnosis</a>
+      <a href="#tahapan" class="block py-2 hover:text-gold transition-colors" onclick="closeMobileMenu()">Tahapan</a>
+      <a href="#somasi" class="block py-2 hover:text-gold transition-colors" onclick="closeMobileMenu()">Draf Somasi</a>
+      <a href="#checklist" class="block py-2 hover:text-gold transition-colors" onclick="closeMobileMenu()">Daftar Bukti</a>
+      <a href="#faq" class="block py-2 hover:text-gold transition-colors" onclick="closeMobileMenu()">FAQ</a>
+      <a href="#kontak" class="block py-2 hover:text-gold transition-colors" onclick="closeMobileMenu()">Kontak</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="beranda" class="pt-16 min-h-screen flex items-center bg-gradient-to-br from-navy via-blue-900 to-teal text-white relative overflow-hidden">
+    <div class="absolute inset-0 opacity-10" style="background-image:url('data:image/svg+xml,<svg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'><g fill=\'none\' fill-rule=\'evenodd\'><g fill=\'%23ffffff\' fill-opacity=\'1\'><rect x=\'0\' y=\'0\' width=\'2\' height=\'2\'/></g></g></svg>');"></div>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
+      <div class="grid lg:grid-cols-2 gap-12 items-center">
+        <div>
+          <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 text-sm mb-6">
+            <span class="w-2 h-2 bg-teal-300 rounded-full animate-pulse"></span>
+            Panduan Sengketa Hukum Interaktif
+          </div>
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold leading-tight mb-6">
+            Selesaikan Sengketa <span class="text-gold">Tanpa Bingung</span>
+          </h1>
+          <p class="text-blue-100 text-lg leading-relaxed mb-8 max-w-lg">
+            Panduan langkah demi langkah mulai dari somasi, negosiasi, mediasi, hingga gugatan. Khusus dirancang untuk masyarakat dan pelaku UMKM.
+          </p>
+          <div class="flex flex-col sm:flex-row gap-4">
+            <a href="#diagnosis" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-gold text-navy font-bold rounded-xl hover:bg-yellow-400 transition-all duration-200 shadow-lg hover:shadow-xl hover:-translate-y-0.5">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+              Mulai Diagnosis Sengketa
+            </a>
+            <a href="#cara-kerja" class="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white/10 border border-white/30 rounded-xl hover:bg-white/20 transition-all duration-200">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+              Cara Kerja
+            </a>
+          </div>
+          <div class="mt-10 flex items-center gap-6 text-sm text-blue-200">
+            <div class="flex items-center gap-1.5"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Gratis</div>
+            <div class="flex items-center gap-1.5"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Tanpa Daftar</div>
+            <div class="flex items-center gap-1.5"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#c9a84c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>Berbasis Hukum Indonesia</div>
+          </div>
+        </div>
+        <!-- Hero Card -->
+        <div class="hidden lg:block">
+          <div class="bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl p-6 shadow-2xl">
+            <div class="flex items-center gap-3 mb-4">
+              <div class="w-10 h-10 bg-teal rounded-xl flex items-center justify-center">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+              </div>
+              <div>
+                <p class="font-semibold text-sm">Asisten SengketaKu</p>
+                <p class="text-blue-200 text-xs flex items-center gap-1"><span class="w-1.5 h-1.5 bg-green-400 rounded-full"></span>Online</p>
+              </div>
+            </div>
+            <div class="space-y-3">
+              <div class="bg-white/10 rounded-xl rounded-tl-none px-4 py-3 text-sm">Halo! Saya mengalami masalah utang piutang dengan mitra bisnis. Apa yang harus saya lakukan?</div>
+              <div class="bg-teal/40 rounded-xl rounded-tr-none px-4 py-3 text-sm ml-4">Halo! Untuk sengketa utang piutang, langkah pertama yang dianjurkan adalah mengirim <strong>surat somasi</strong> kepada debitur. Berdasarkan KUHPerdata Pasal 1238, somasi adalah teguran resmi yang memberi kesempatan penyelesaian damai sebelum ke jalur hukum.</div>
+              <div class="flex gap-2 flex-wrap mt-2">
+                <button class="text-xs bg-white/10 border border-white/20 rounded-full px-3 py-1 hover:bg-white/20 transition-colors">Contoh surat somasi</button>
+                <button class="text-xs bg-white/10 border border-white/20 rounded-full px-3 py-1 hover:bg-white/20 transition-colors">Kapan mediasi?</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"><polyline points="6 9 12 15 18 9"/></svg>
+    </div>
+  </section>
+
+  <!-- ===== DISCLAIMER BANNER ===== -->
+  <div class="bg-amber-50 border-b border-amber-200 py-3 px-4">
+    <div class="max-w-7xl mx-auto flex items-start gap-3">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="flex-shrink-0 mt-0.5"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+      <p class="text-amber-800 text-sm"><strong>Disclaimer:</strong> Seluruh informasi, rekomendasi tahapan, perkiraan waktu dan biaya, serta draf somasi di platform ini bersifat panduan umum dan <strong>tidak menggantikan nasihat advokat atau konsultan hukum berpengalaman</strong>. Untuk kasus spesifik, selalu konsultasikan dengan advokat terdaftar.</p>
+    </div>
+  </div>
+
+  <!-- ===== JENIS SENGKETA ===== -->
+  <section id="jenis-sengketa" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <span class="text-teal font-semibold text-sm uppercase tracking-widest">Layanan Kami</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-2">Jenis Sengketa yang Kami Bantu</h2>
+        <p class="text-gray-500 mt-3 max-w-2xl mx-auto">Panduan tersedia untuk berbagai jenis sengketa perdata yang umum terjadi di masyarakat dan dunia usaha UMKM.</p>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Kartu Jenis Sengketa -->
+        <div class="sengketa-card group bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="piliJenisSengketa('utang_piutang')">
+          <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-navy group-hover:text-white transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1a2e5a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="group-hover:stroke-white transition-colors"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          </div>
+          <h3 class="font-bold text-navy text-lg mb-2">Utang Piutang</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Sengketa pinjaman uang, kredit tidak terbayar, atau pelanggaran perjanjian hutang antara individu maupun badan usaha.</p>
+          <div class="mt-4 flex items-center gap-1 text-teal text-sm font-medium group-hover:gap-2 transition-all">Mulai panduan <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+        </div>
+        <div class="sengketa-card group bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="piliJenisSengketa('wanprestasi')">
+          <div class="w-12 h-12 bg-purple-50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-navy group-hover:text-white transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="group-hover:stroke-white transition-colors"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <h3 class="font-bold text-navy text-lg mb-2">Wanprestasi Kontrak</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Pelanggaran perjanjian bisnis, ingkar janji atas kontrak kerja sama, pengadaan barang, atau jasa yang sudah disepakati.</p>
+          <div class="mt-4 flex items-center gap-1 text-teal text-sm font-medium group-hover:gap-2 transition-all">Mulai panduan <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+        </div>
+        <div class="sengketa-card group bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="piliJenisSengketa('sewa_menyewa')">
+          <div class="w-12 h-12 bg-teal-50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-navy group-hover:text-white transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1a9e8c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="group-hover:stroke-white transition-colors"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3 class="font-bold text-navy text-lg mb-2">Sewa-Menyewa</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Sengketa kontrak sewa rumah, ruko, kendaraan, atau aset lain termasuk pemutusan sewa sepihak dan deposit tidak kembali.</p>
+          <div class="mt-4 flex items-center gap-1 text-teal text-sm font-medium group-hover:gap-2 transition-all">Mulai panduan <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+        </div>
+        <div class="sengketa-card group bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="piliJenisSengketa('tanah')">
+          <div class="w-12 h-12 bg-amber-50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-navy group-hover:text-white transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b45309" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="group-hover:stroke-white transition-colors"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
+          </div>
+          <h3 class="font-bold text-navy text-lg mb-2">Sengketa Tanah</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Sengketa kepemilikan tanah, batas tanah, jual beli tanah bermasalah, atau hak atas tanah yang tumpang tindih.</p>
+          <div class="mt-4 flex items-center gap-1 text-teal text-sm font-medium group-hover:gap-2 transition-all">Mulai panduan <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+        </div>
+        <div class="sengketa-card group bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="piliJenisSengketa('ketenagakerjaan')">
+          <div class="w-12 h-12 bg-green-50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-navy group-hover:text-white transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#166534" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="group-hover:stroke-white transition-colors"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3 class="font-bold text-navy text-lg mb-2">Ketenagakerjaan</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Sengketa PHK tidak sah, upah tidak dibayar, pelanggaran kontrak kerja, atau hak pesangon yang tidak dipenuhi pengusaha.</p>
+          <div class="mt-4 flex items-center gap-1 text-teal text-sm font-medium group-hover:gap-2 transition-all">Mulai panduan <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+        </div>
+        <div class="sengketa-card group bg-white border border-gray-100 rounded-2xl p-6 shadow-sm hover:shadow-lg hover:-translate-y-1 transition-all duration-300 cursor-pointer" onclick="piliJenisSengketa('konsumen')">
+          <div class="w-12 h-12 bg-red-50 rounded-xl flex items-center justify-center mb-4 group-hover:bg-navy group-hover:text-white transition-colors">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b91c1c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="group-hover:stroke-white transition-colors"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          </div>
+          <h3 class="font-bold text-navy text-lg mb-2">Sengketa Konsumen</h3>
+          <p class="text-gray-500 text-sm leading-relaxed">Barang cacat, penipuan online, jasa tidak sesuai perjanjian, atau pelanggaran hak konsumen oleh pelaku usaha.</p>
+          <div class="mt-4 flex items-center gap-1 text-teal text-sm font-medium group-hover:gap-2 transition-all">Mulai panduan <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CARA KERJA ===== -->
+  <section id="cara-kerja" class="py-20 bg-navy-50 bg-gradient-to-br from-slate-50 to-blue-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <span class="text-teal font-semibold text-sm uppercase tracking-widest">Proses Mudah</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-2">Cara Kerja SengketaKu</h2>
+      </div>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="text-center">
+          <div class="w-16 h-16 bg-navy rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg>
+          </div>
+          <div class="text-navy font-bold text-4xl mb-1">01</div>
+          <h3 class="font-bold text-navy text-lg mb-2">Diagnosis Sengketa</h3>
+          <p class="text-gray-500 text-sm">Isi wizard singkat tentang jenis sengketa, pihak yang terlibat, nilai, dan bukti yang Anda miliki.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 bg-teal rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+          </div>
+          <div class="text-teal font-bold text-4xl mb-1">02</div>
+          <h3 class="font-bold text-navy text-lg mb-2">Rekomendasi Tahap</h3>
+          <p class="text-gray-500 text-sm">Dapatkan rekomendasi tahap penyelesaian yang sesuai beserta alasan dan dokumen yang perlu disiapkan.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 bg-gold rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#1a2e5a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/></svg>
+          </div>
+          <div class="text-gold font-bold text-4xl mb-1">03</div>
+          <h3 class="font-bold text-navy text-lg mb-2">Buat Draf Somasi</h3>
+          <p class="text-gray-500 text-sm">Gunakan pembuat draf otomatis untuk membuat surat somasi profesional dalam hitungan menit.</p>
+        </div>
+        <div class="text-center">
+          <div class="w-16 h-16 bg-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          </div>
+          <div class="text-purple-600 font-bold text-4xl mb-1">04</div>
+          <h3 class="font-bold text-navy text-lg mb-2">Tanya Asisten AI</h3>
+          <p class="text-gray-500 text-sm">Gunakan chatbot untuk menjawab pertanyaan spesifik tentang sengketa Anda kapan saja.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DIAGNOSIS WIZARD ===== -->
+  <section id="diagnosis" class="py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-teal font-semibold text-sm uppercase tracking-widest">Langkah Pertama</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-2">Diagnosis Sengketa Anda</h2>
+        <p class="text-gray-500 mt-3">Jawab beberapa pertanyaan untuk mendapat rekomendasi tahap penyelesaian yang tepat.</p>
+      </div>
+
+      <!-- Progress Bar -->
+      <div class="mb-8">
+        <div class="flex justify-between text-sm text-gray-500 mb-2">
+          <span>Langkah <span id="currentStep">1</span> dari 4</span>
+          <span id="progressPercent">25%</span>
+        </div>
+        <div class="w-full bg-gray-100 rounded-full h-2.5">
+          <div id="progressBar" class="bg-teal h-2.5 rounded-full transition-all duration-500" style="width:25%"></div>
+        </div>
+        <div class="flex justify-between mt-2">
+          <div class="wizard-step-dot active" data-step="1">1</div>
+          <div class="wizard-step-dot" data-step="2">2</div>
+          <div class="wizard-step-dot" data-step="3">3</div>
+          <div class="wizard-step-dot" data-step="4">4</div>
+        </div>
+      </div>
+
+      <!-- Wizard Container -->
+      <div id="wizardContainer" class="bg-white border border-gray-100 rounded-2xl shadow-lg overflow-hidden">
+        <!-- Step 1: Jenis Sengketa -->
+        <div id="wizardStep1" class="wizard-step p-8">
+          <h3 class="text-xl font-bold text-navy mb-2">Jenis Sengketa</h3>
+          <p class="text-gray-500 text-sm mb-6">Pilih jenis sengketa yang paling sesuai dengan situasi Anda:</p>
+          <div class="grid sm:grid-cols-2 gap-3" id="jenisSengketaOptions">
+            <label class="wizard-option"><input type="radio" name="jenisSengketa" value="utang_piutang" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Utang Piutang</div><div class="text-gray-400 text-xs mt-1">Pinjaman tidak dilunasi</div></div></label>
+            <label class="wizard-option"><input type="radio" name="jenisSengketa" value="wanprestasi" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Wanprestasi Kontrak</div><div class="text-gray-400 text-xs mt-1">Pelanggaran perjanjian bisnis</div></div></label>
+            <label class="wizard-option"><input type="radio" name="jenisSengketa" value="sewa_menyewa" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Sewa-Menyewa</div><div class="text-gray-400 text-xs mt-1">Sengketa kontrak sewa</div></div></label>
+            <label class="wizard-option"><input type="radio" name="jenisSengketa" value="tanah" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Sengketa Tanah</div><div class="text-gray-400 text-xs mt-1">Kepemilikan atau batas tanah</div></div></label>
+            <label class="wizard-option"><input type="radio" name="jenisSengketa" value="ketenagakerjaan" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Ketenagakerjaan</div><div class="text-gray-400 text-xs mt-1">PHK, upah, hak pekerja</div></div></label>
+            <label class="wizard-option"><input type="radio" name="jenisSengketa" value="konsumen" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Sengketa Konsumen</div><div class="text-gray-400 text-xs mt-1">Barang/jasa bermasalah</div></div></label>
+          </div>
+          <div class="flex justify-end mt-6">
+            <button onclick="wizardNext()" class="px-6 py-3 bg-navy text-white font-semibold rounded-xl hover:bg-blue-800 transition-colors disabled:opacity-50">Lanjut →</button>
+          </div>
+        </div>
+
+        <!-- Step 2: Pihak yang Terlibat -->
+        <div id="wizardStep2" class="wizard-step hidden p-8">
+          <h3 class="text-xl font-bold text-navy mb-2">Pihak yang Terlibat</h3>
+          <p class="text-gray-500 text-sm mb-6">Siapa saja pihak yang terlibat dalam sengketa ini?</p>
+          <div class="space-y-3">
+            <label class="wizard-option"><input type="radio" name="pihakTerlibat" value="individu_individu" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Individu vs. Individu</div><div class="text-gray-400 text-xs mt-1">Perorangan dengan perorangan</div></div></label>
+            <label class="wizard-option"><input type="radio" name="pihakTerlibat" value="individu_perusahaan" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Individu vs. Perusahaan/UMKM</div><div class="text-gray-400 text-xs mt-1">Perorangan dengan badan usaha</div></div></label>
+            <label class="wizard-option"><input type="radio" name="pihakTerlibat" value="perusahaan_perusahaan" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Perusahaan vs. Perusahaan</div><div class="text-gray-400 text-xs mt-1">Badan usaha dengan badan usaha</div></div></label>
+            <label class="wizard-option"><input type="radio" name="pihakTerlibat" value="individu_pemerintah" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Individu vs. Instansi Pemerintah</div><div class="text-gray-400 text-xs mt-1">Perorangan dengan lembaga negara</div></div></label>
+          </div>
+          <div class="flex justify-between mt-6">
+            <button onclick="wizardPrev()" class="px-6 py-3 border border-gray-200 text-gray-600 font-semibold rounded-xl hover:bg-gray-50 transition-colors">← Kembali</button>
+            <button onclick="wizardNext()" class="px-6 py-3 bg-navy text-white font-semibold rounded-xl hover:bg-blue-800 transition-colors">Lanjut →</button>
+          </div>
+        </div>
+
+        <!-- Step 3: Nilai Sengketa -->
+        <div id="wizardStep3" class="wizard-step hidden p-8">
+          <h3 class="text-xl font-bold text-navy mb-2">Nilai Sengketa</h3>
+          <p class="text-gray-500 text-sm mb-6">Berapa perkiraan nilai materi yang disengketakan?</p>
+          <div class="space-y-3">
+            <label class="wizard-option"><input type="radio" name="nilaiSengketa" value="kecil" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Di bawah Rp 500 juta</div><div class="text-gray-400 text-xs mt-1">Sengketa nilai kecil</div></div></label>
+            <label class="wizard-option"><input type="radio" name="nilaiSengketa" value="menengah" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Rp 500 juta – Rp 5 miliar</div><div class="text-gray-400 text-xs mt-1">Sengketa nilai menengah</div></div></label>
+            <label class="wizard-option"><input type="radio" name="nilaiSengketa" value="besar" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Di atas Rp 5 miliar</div><div class="text-gray-400 text-xs mt-1">Sengketa nilai besar</div></div></label>
+            <label class="wizard-option"><input type="radio" name="nilaiSengketa" value="nonmateri" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Non-materi / Sulit dinilai</div><div class="text-gray-400 text-xs mt-1">Sengketa hak, nama baik, dll</div></div></label>
+          </div>
+          <div class="flex justify-between mt-6">
+            <button onclick="wizardPrev()" class="px-6 py-3 border border-gray-200 text-gray-600 font-semibold rounded-xl hover:bg-gray-50 transition-colors">← Kembali</button>
+            <button onclick="wizardNext()" class="px-6 py-3 bg-navy text-white font-semibold rounded-xl hover:bg-blue-800 transition-colors">Lanjut →</button>
+          </div>
+        </div>
+
+        <!-- Step 4: Bukti -->
+        <div id="wizardStep4" class="wizard-step hidden p-8">
+          <h3 class="text-xl font-bold text-navy mb-2">Bukti yang Dimiliki</h3>
+          <p class="text-gray-500 text-sm mb-6">Pilih semua bukti yang saat ini Anda miliki (boleh lebih dari satu):</p>
+          <div class="grid sm:grid-cols-2 gap-3">
+            <label class="wizard-option-check"><input type="checkbox" name="bukti" value="kontrak" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Kontrak / Perjanjian Tertulis</div></div></label>
+            <label class="wizard-option-check"><input type="checkbox" name="bukti" value="kuitansi" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Kuitansi / Bukti Transfer</div></div></label>
+            <label class="wizard-option-check"><input type="checkbox" name="bukti" value="pesan" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Pesan / Chat / Email</div></div></label>
+            <label class="wizard-option-check"><input type="checkbox" name="bukti" value="saksi" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Saksi yang Dapat Dihadirkan</div></div></label>
+            <label class="wizard-option-check"><input type="checkbox" name="bukti" value="foto_video" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Foto / Video Bukti</div></div></label>
+            <label class="wizard-option-check"><input type="checkbox" name="bukti" value="minim" class="hidden"/><div class="border-2 border-gray-200 rounded-xl p-4 cursor-pointer hover:border-teal transition-colors"><div class="font-semibold text-navy text-sm">Minim / Belum Ada Bukti</div></div></label>
+          </div>
+          <div class="flex justify-between mt-6">
+            <button onclick="wizardPrev()" class="px-6 py-3 border border-gray-200 text-gray-600 font-semibold rounded-xl hover:bg-gray-50 transition-colors">← Kembali</button>
+            <button onclick="hitungRekomendasiTahap()" class="px-6 py-3 bg-teal text-white font-semibold rounded-xl hover:bg-teal-600 transition-colors">🔍 Dapatkan Rekomendasi</button>
+          </div>
+        </div>
+
+        <!-- Hasil Rekomendasi -->
+        <div id="wizardHasil" class="wizard-step hidden p-8">
+          <div id="rekomendasiContent"></div>
+          <div class="mt-6 flex flex-col sm:flex-row gap-3">
+            <button onclick="resetWizard()" class="px-6 py-3 border border-gray-200 text-gray-600 font-semibold rounded-xl hover:bg-gray-50 transition-colors">↺ Mulai Ulang</button>
+            <a href="#tahapan" class="px-6 py-3 bg-navy text-white font-semibold rounded-xl hover:bg-blue-800 transition-colors text-center">Lihat Peta Tahapan →</a>
+            <a href="#somasi" class="px-6 py-3 bg-teal text-white font-semibold rounded-xl hover:bg-teal-600 transition-colors text-center">Buat Draf Somasi →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PETA TAHAPAN ===== -->
+  <section id="tahapan" class="py-20 bg-gradient-to-br from-slate-50 to-blue-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <span class="text-teal font-semibold text-sm uppercase tracking-widest">Alur Proses</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-2">Peta Tahapan Sengketa</h2>
+        <p class="text-gray-500 mt-3">Klik setiap tahap untuk melihat detail dokumen, estimasi waktu, dan biaya.</p>
+      </div>
+      <div id="tahapanTimeline" class="relative">
+        <!-- Timeline items dibuat oleh JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PEMBUAT DRAF SOMASI ===== -->
+  <section id="somasi" class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-teal font-semibold text-sm uppercase tracking-widest">Alat Bantu</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-2">Pembuat Draf Surat Somasi</h2>
+        <p class="text-gray-500 mt-3 max-w-2xl mx-auto">Isi formulir di bawah dan lihat draf somasi Anda secara langsung. Salin atau cetak setelah selesai.</p>
+      </div>
+      <div class="grid lg:grid-cols-2 gap-8 items-start">
+        <!-- Form -->
+        <div class="bg-white border border-gray-100 rounded-2xl shadow-sm p-6 space-y-5">
+          <h3 class="font-bold text-navy text-lg border-b border-gray-100 pb-3">Data Somasi</h3>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1">Nama Pengirim (Anda)</label>
+              <input type="text" id="somasiPengirim" placeholder="Nama lengkap Anda" class="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal/50 focus:border-teal transition-colors" oninput="updateSomasiPreview()"/>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1">Alamat Pengirim</label>
+              <input type="text" id="somasiAlamatPengirim" placeholder="Alamat lengkap" class="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal/50 focus:border-teal transition-colors" oninput="updateSomasiPreview()"/>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1">Nama Penerima (Terlapor)</label>
+              <input type="text" id="somasiPenerima" placeholder="Nama penerima somasi" class="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal/50 focus:border-teal transition-colors" oninput="updateSomasiPreview()"/>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1">Alamat Penerima</label>
+              <input type="text" id="somasiAlamatPenerima" placeholder="Alamat penerima" class="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal/50 focus:border-teal transition-colors" oninput="updateSomasiPreview()"/>
+            </div>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Jenis Sengketa</label>
+            <select id="somasiJenis" class="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal/50 focus:border-teal transition-colors" onchange="updateSomasiPreview()">
+              <option value="">Pilih jenis sengketa...</option>
+              <option value="utang_piutang">Utang Piutang</option>
+              <option value="wanprestasi">Wanprestasi Kontrak</option>
+              <option value="sewa_menyewa">Sewa-Menyewa</option>
+              <option value="tanah">Sengketa Tanah</option>
+              <option value="ketenagakerjaan">Ketenagakerjaan</option>
+              <option value="konsumen">Sengketa Konsumen</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Uraian Permasalahan</label>
+            <textarea id="somasiUraian" rows="4" placeholder="Jelaskan secara singkat permasalahan yang terjadi..." class="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal/50 focus:border-teal transition-colors resize-none" oninput="updateSomasiPreview()"></textarea>
+          </div>
+          <div class="grid sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1">Tuntutan / Permintaan</label>
+              <input type="text" id="somasiTuntutan" placeholder="Misal: lunasi hutang Rp 50 juta" class="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal/50 focus:border-teal transition-colors" oninput="updateSomasiPreview()"/>
+            </div>
+            <div>
+              <label class="block text-sm font-medium text-gray-700 mb-1">Batas Waktu (hari)</label>
+              <input type="number" id="somasiBataswaktu" value="14" min="7" max="60" class="w-full border border-gray-200 rounded-lg px-3 py-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-teal/50 focus:border-teal transition-colors" oninput="updateSomasiPreview()"/>
+            </div>
+          </div>
+        </div>
+
+        <!-- Preview -->
+        <div id="somasiPreviewWrapper" class="bg-gray-50 border border-gray-200 rounded-2xl overflow-hidden">
+          <div class="flex items-center justify-between px-6 py-4 border-b border-gray-200 bg-white">
+            <span class="font-semibold text-navy text-sm">Pratinjau Surat Somasi</span>
+            <div class="flex gap-2">
+              <button onclick="salinSomasi()" class="flex items-center gap-1.5 px-3 py-1.5 bg-teal text-white text-xs font-semibold rounded-lg hover:bg-teal-600 transition-colors">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+                Salin
+              </button>
+              <button onclick="cetakSomasi()" class="flex items-center gap-1.5 px-3 py-1.5 bg-navy text-white text-xs font-semibold rounded-lg hover:bg-blue-800 transition-colors">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+                Cetak
+              </button>
+            </div>
+          </div>
+          <div id="somasiPreview" class="p-6 text-sm leading-relaxed text-gray-700 somasi-preview min-h-64 font-mono whitespace-pre-wrap">
+            <span class="text-gray-400 italic">Isi formulir di sebelah kiri untuk melihat pratinjau surat somasi...</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DAFTAR PERIKSA BUKTI ===== -->
+  <section id="checklist" class="py-20 bg-gradient-to-br from-slate-50 to-blue-50">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <span class="text-teal font-semibold text-sm uppercase tracking-widest">Persiapan</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-2">Daftar Periksa Bukti</h2>
+        <p class="text-gray-500 mt-3">Centang bukti yang sudah Anda miliki. Progres tersimpan otomatis.</p>
+      </div>
+      <!-- Filter Jenis -->
+      <div class="flex flex-wrap gap-2 justify-center mb-8">
+        <button class="checklist-filter-btn active px-4 py-2 rounded-full text-sm font-medium border border-teal bg-teal text-white transition-colors" onclick="filterChecklist('semua', this)">Semua Sengketa</button>
+        <button class="checklist-filter-btn px-4 py-2 rounded-full text-sm font-medium border border-gray-200 text-gray-600 hover:border-teal hover:text-teal transition-colors" onclick="filterChecklist('utang_piutang', this)">Utang Piutang</button>
+        <button class="checklist-filter-btn px-4 py-2 rounded-full text-sm font-medium border border-gray-200 text-gray-600 hover:border-teal hover:text-teal transition-colors" onclick="filterChecklist('wanprestasi', this)">Wanprestasi</button>
+        <button class="checklist-filter-btn px-4 py-2 rounded-full text-sm font-medium border border-gray-200 text-gray-600 hover:border-teal hover:text-teal transition-colors" onclick="filterChecklist('sewa_menyewa', this)">Sewa-Menyewa</button>
+        <button class="checklist-filter-btn px-4 py-2 rounded-full text-sm font-medium border border-gray-200 text-gray-600 hover:border-teal hover:text-teal transition-colors" onclick="filterChecklist('tanah', this)">Tanah</button>
+        <button class="checklist-filter-btn px-4 py-2 rounded-full text-sm font-medium border border-gray-200 text-gray-600 hover:border-teal hover:text-teal transition-colors" onclick="filterChecklist('ketenagakerjaan', this)">Ketenagakerjaan</button>
+        <button class="checklist-filter-btn px-4 py-2 rounded-full text-sm font-medium border border-gray-200 text-gray-600 hover:border-teal hover:text-teal transition-colors" onclick="filterChecklist('konsumen', this)">Konsumen</button>
+      </div>
+      <!-- Progress -->
+      <div class="bg-white border border-gray-100 rounded-2xl p-5 shadow-sm mb-6">
+        <div class="flex justify-between items-center mb-2">
+          <span class="text-sm font-medium text-navy">Progres Kelengkapan Bukti</span>
+          <span id="checklistProgress" class="text-sm font-bold text-teal">0 / 0</span>
+        </div>
+        <div class="w-full bg-gray-100 rounded-full h-3">
+          <div id="checklistProgressBar" class="bg-teal h-3 rounded-full transition-all duration-500" style="width:0%"></div>
+        </div>
+      </div>
+      <!-- Checklist Items -->
+      <div id="checklistContainer" class="space-y-3"></div>
+      <div class="text-center mt-6">
+        <button onclick="resetChecklist()" class="px-4 py-2 text-sm text-gray-500 hover:text-red-500 transition-colors">↺ Reset Semua Centang</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <section id="faq" class="py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-14">
+        <span class="text-teal font-semibold text-sm uppercase tracking-widest">Pertanyaan Umum</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold text-navy mt-2">FAQ</h2>
+      </div>
+      <div id="faqContainer" class="space-y-3"></div>
+    </div>
+  </section>
+
+  <!-- ===== KONTAK ===== -->
+  <section id="kontak" class="py-20 bg-navy text-white">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <span class="text-gold font-semibold text-sm uppercase tracking-widest">Butuh Bantuan Lebih?</span>
+      <h2 class="text-3xl sm:text-4xl font-extrabold mt-2 mb-4">Hubungi Kami</h2>
+      <p class="text-blue-200 text-lg mb-10 max-w-xl mx-auto">SengketaKu adalah panduan informasi. Untuk konsultasi hukum mengikat, kami menyarankan menghubungi advokat berpengalaman.</p>
+      <div class="grid sm:grid-cols-3 gap-6 text-center">
+        <div class="bg-white/10 rounded-2xl p-6 hover:bg-white/20 transition-colors">
+          <div class="w-12 h-12 bg-gold rounded-xl flex items-center justify-center mx-auto mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#1a2e5a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <h3 class="font-bold mb-1">Email</h3>
+          <p class="text-blue-200 text-sm">info@sengketaku.id</p>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-6 hover:bg-white/20 transition-colors">
+          <div class="w-12 h-12 bg-teal rounded-xl flex items-center justify-center mx-auto mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+          </div>
+          <h3 class="font-bold mb-1">Live Chat</h3>
+          <p class="text-blue-200 text-sm">Tersedia via chatbot di halaman ini</p>
+        </div>
+        <div class="bg-white/10 rounded-2xl p-6 hover:bg-white/20 transition-colors">
+          <div class="w-12 h-12 bg-purple-500 rounded-xl flex items-center justify-center mx-auto mb-4">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.18 2 2 0 012.18 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.72 6.72l1.21-1.21a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <h3 class="font-bold mb-1">Hotline</h3>
+          <p class="text-blue-200 text-sm">0800-SENGKETA (Senin–Jumat)</p>
+        </div>
+      </div>
+      <p class="mt-10 text-blue-300 text-sm">Untuk menemukan advokat terdaftar, kunjungi <a href="https://peradi.or.id" target="_blank" class="text-gold hover:underline font-medium">peradi.or.id</a> atau <a href="https://bphn.go.id" target="_blank" class="text-gold hover:underline font-medium">bphn.go.id</a></p>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="bg-gray-900 text-gray-400 py-10 px-4">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+        <div>
+          <div class="flex items-center gap-2 mb-3">
+            <div class="w-7 h-7 bg-gold rounded-md flex items-center justify-center">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1a2e5a" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1l3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1z"/></svg>
+            </div>
+            <span class="text-white font-bold">Sengketa<span class="text-gold">Ku</span></span>
+          </div>
+          <p class="text-sm leading-relaxed">Panduan interaktif penyelesaian sengketa hukum untuk masyarakat dan UMKM Indonesia.</p>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-3 text-sm">Fitur</h4>
+          <ul class="space-y-2 text-sm">
+            <li><a href="#diagnosis" class="hover:text-white transition-colors">Diagnosis Sengketa</a></li>
+            <li><a href="#tahapan" class="hover:text-white transition-colors">Peta Tahapan</a></li>
+            <li><a href="#somasi" class="hover:text-white transition-colors">Draf Somasi</a></li>
+            <li><a href="#checklist" class="hover:text-white transition-colors">Daftar Bukti</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-3 text-sm">Jenis Sengketa</h4>
+          <ul class="space-y-2 text-sm">
+            <li>Utang Piutang</li>
+            <li>Wanprestasi Kontrak</li>
+            <li>Sewa-Menyewa</li>
+            <li>Sengketa Tanah</li>
+            <li>Ketenagakerjaan</li>
+            <li>Sengketa Konsumen</li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="text-white font-semibold mb-3 text-sm">Dasar Hukum Utama</h4>
+          <ul class="space-y-2 text-sm">
+            <li>KUHPerdata (BW)</li>
+            <li>UU No. 2 Tahun 2004 (PPHI)</li>
+            <li>UU No. 8 Tahun 1999 (Perlindungan Konsumen)</li>
+            <li>UU No. 30 Tahun 1999 (Arbitrase)</li>
+            <li>PERMA No. 1 Tahun 2016 (Mediasi)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-gray-800 pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-xs">
+        <p>© 2025 SengketaKu. Panduan informasi hukum, bukan layanan advokat.</p>
+        <p class="text-amber-400 font-medium">⚠ Seluruh konten bersifat panduan umum, bukan nasihat hukum mengikat.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== CHATBOT FLOATING BUTTON ===== -->
+  <div id="chatbotBtn" onclick="toggleChatbot()" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-teal rounded-full shadow-2xl flex items-center justify-center cursor-pointer hover:bg-teal-600 hover:scale-110 transition-all duration-200" title="Tanya Asisten SengketaKu">
+    <svg id="chatIcon" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+    <svg id="closeIcon" class="hidden" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    <span id="chatBadge" class="absolute -top-1 -right-1 w-5 h-5 bg-red-500 rounded-full text-white text-xs flex items-center justify-center font-bold hidden">1</span>
+  </div>
+
+  <!-- ===== CHATBOT WINDOW ===== -->
+  <div id="chatbotWindow" class="hidden fixed bottom-24 right-6 z-50 w-full max-w-sm bg-white rounded-2xl shadow-2xl overflow-hidden border border-gray-100 flex flex-col" style="height:520px;">
+    <!-- Header -->
+    <div class="bg-navy px-4 py-3 flex items-center justify-between flex-shrink-0">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 bg-teal rounded-xl flex items-center justify-center">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg>
+        </div>
+        <div>
+          <p class="text-white font-semibold text-sm">Asisten SengketaKu</p>
+          <p class="text-blue-200 text-xs flex items-center gap-1"><span class="w-1.5 h-1.5 bg-green-400 rounded-full"></span>Siap membantu</p>
+        </div>
+      </div>
+      <button onclick="clearChat()" class="text-blue-200 hover:text-white transition-colors p-1" title="Hapus riwayat">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14a2 2 0 01-2 2H8a2 2 0 01-2-2L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4a1 1 0 011-1h4a1 1 0 011 1v2"/></svg>
+      </button>
+    </div>
+    <!-- Messages -->
+    <div id="chatMessages" class="flex-1 overflow-y-auto p-4 space-y-3 scroll-smooth"></div>
+    <!-- Suggested Questions -->
+    <div id="suggestedQuestions" class="px-4 pb-2 flex flex-wrap gap-1.5 flex-shrink-0"></div>
+    <!-- Input -->
+    <div class="p-3 border-t border-gray-100 flex gap-2 flex-shrink-0">
+      <input id="chatInput" type="text" placeholder="Ketik pertanyaan Anda..." class="flex-1 border border-gray-200 rounded-xl px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-teal/50 focus:border-teal transition-colors" onkeydown="if(event.key==='Enter')kirimPesan()"/>
+      <button onclick="kirimPesan()" class="w-10 h-10 bg-teal rounded-xl flex items-center justify-center hover:bg-teal-600 transition-colors flex-shrink-0">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
